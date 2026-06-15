@@ -1,0 +1,14 @@
+# ninja log v5
+6	70	0	C:/Users/Unify/StudentRegistrationApp/android/app/.cxx/Debug/4f254732/x86/CMakeFiles/cmake.verify_globs	d8a449c9a646346d
+114	19291	7954614859739982	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8bbbd5b2a8b6d44a325dd72c95e067d8/react/renderer/components/safeareacontext/EventEmitters.cpp.o	f98f7d26e04205a7
+145	19964	7954614866758258	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/bc38b3be35051a78d713765647ac730a/generated/source/codegen/jni/safeareacontext-generated.cpp.o	6e191a0301fe7466
+130	20030	7954614867889228	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/73e573ce796f4557e4215b4062807c45/jni/react/renderer/components/safeareacontext/States.cpp.o	b123a83dd681a366
+17	23773	7954614905255980	CMakeFiles/appmodules.dir/OnLoad.cpp.o	333d8307be6e2a9d
+32	25440	7954614921788384	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/2a73e6388c40593685d92eb4db3095ed/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o	7ca93b4b5bbbfd26
+47	27634	7954614944163092	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/73e573ce796f4557e4215b4062807c45/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	db31ad677b4490e1
+62	28800	7954614955713531	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8e5d56653ced91aceb9602116bc2588d/renderer/components/safeareacontext/ComponentDescriptors.cpp.o	dcf3c3f91729d2d8
+94	29966	7954614967481844	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/73e573ce796f4557e4215b4062807c45/jni/react/renderer/components/safeareacontext/Props.cpp.o	6f1e8c08f32e2b60
+78	32198	7954614989061651	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/8d01edac7eb6ade9d60358f6d39ce284/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	549692058ddd6f91
+3	32493	7954614991994123	CMakeFiles/appmodules.dir/C_/Users/Unify/StudentRegistrationApp/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	38e61b839f147da2
+32199	32654	7954614994262904	C:/Users/Unify/StudentRegistrationApp/android/app/build/intermediates/cxx/Debug/4f254732/obj/x86/libreact_codegen_safeareacontext.so	9e3f0d4183bc4dee
+32655	32978	7954614997756013	C:/Users/Unify/StudentRegistrationApp/android/app/build/intermediates/cxx/Debug/4f254732/obj/x86/libappmodules.so	eb559b7780152c38
